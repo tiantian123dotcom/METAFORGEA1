@@ -269,3 +269,20 @@ tr.ph td{color:#6f655a}
 
 .demo{margin-top:16px;padding-top:14px;border-top:1px solid #3d2b1a;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.demo small{width:100%;color:var(--mu);font-size:12px}.demo .demob{background:none;border:1px solid #5a3a18;color:var(--tx);padding:7px 14px;font-size:13px}.demo .demob:hover{border-color:var(--or)}
 .pwwrap{position:relative}.pwwrap input{padding-right:48px}.eye{position:absolute;right:6px;top:50%;transform:translateY(-50%);background:none;border:0;color:var(--mu);cursor:pointer;padding:8px;display:grid;place-items:center;border-radius:6px}.eye:hover,.eye.on{color:var(--or)}.eye svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* ===== ADDED: semantic wrappers, field errors, toast, contact, images ===== */
+#app>header{display:contents}#app>main{display:block}
+.fe{color:var(--bad);font-size:12px;min-height:0}
+.pwwrap+.fe,input+.fe{margin-top:4px}
+.toast{position:fixed;top:76px;right:16px;z-index:80;background:#241a10;border:1px solid var(--or);border-radius:12px;padding:12px 16px;max-width:300px;box-shadow:0 8px 30px #000a;animation:tin .4s}
+@keyframes tin{from{transform:translateX(30px);opacity:0}}
+.ok{color:var(--ok)}.okbox{border:1px solid var(--ok);border-radius:10px;padding:12px;margin-top:12px;color:var(--ok)}
+.fig img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line);display:block}
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}@media(max-width:760px){.cgrid{grid-template-columns:1fr}}
+select{width:100%;background:#0d0b09;color:var(--tx);border:1px solid var(--line);border-radius:8px;padding:12px;font:inherit}
+details.faq{border-bottom:1px solid var(--line);padding:8px 0}details.faq summary{cursor:pointer}
+.sub{font-size:13px;margin:10px 0 0}
+
+.nrow{display:grid;grid-template-columns:2fr 2fr 1fr;gap:10px}@media(max-width:480px){.nrow{grid-template-columns:1fr 1fr}.nrow>div:last-child{grid-column:1/-1}}
+
+#dlg{position:fixed;inset:0;z-index:100;background:#000b;display:grid;place-items:center;padding:20px;backdrop-filter:blur(4px)}.dbox{background:var(--panel);border:1px solid var(--or);border-radius:14px;padding:24px;max-width:340px;width:100%;box-shadow:0 0 60px #f26a1444}.dbox h3{font-size:24px;margin-bottom:8px}.dbox p{color:var(--mu);margin:0 0 18px}.dbox .row .btn{flex:1}
